@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Empreendimento — Rose Gold</title>
+  <meta name="description" content="Apartamentos 2 dorms com varanda, vaga opcional e lazer com piscina. Financ. aprovado. Simule e fale no WhatsApp.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Seu novo lar — 2 dorms, varanda e lazer" />
+  <meta property="og:description" content="Financiamento aprovado. Entrada a partir de R$800 — 33x R$899. Veja o decorado e a localização." />
+  <meta property="og:image" content="poster-decorado.jpg" />
+
+  <style>
+    /* Tipografia e cores elegantes */
+    :root{
+      --bg:#fbf8f7;
+      --card:#ffffff;
+      --muted:#777777;
+      --text:#222222;
+      --rose:#dca89a;
+      --rose-dark:#b86d5c;
+      --glass: rgba(255,255,255,0.6);
+      --radius:16px;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:var(--text);-webkit-font-smoothing:antialiased}
+    .container{max-width:1200px;margin:36px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--rose),var(--rose-dark));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;box-shadow:0 6px 24px rgba(184,109,92,0.12)}
+    .title h1{margin:0;font-size:20px;letter-spacing:-0.2px}
+    .title p{margin:2px 0 0;color:var(--muted);font-size:14px}
+
+    .layout{display:grid;grid-template-columns:1fr 380px;gap:24px;margin-top:22px}
+
+    /* Principal card com imagem/video hero */
+    .hero{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 40px rgba(29,20,17,0.06)}
+    .hero-top{display:grid;grid-template-columns:1fr 360px}
+    .hero-media{padding:18px}
+    .hero-media video, .hero-media img{width:100%;height:auto;border-radius:12px}
+    .hero-side{padding:22px;background:linear-gradient(180deg,rgba(220,168,154,0.06),transparent)}
+    .badge{display:inline-block;padding:8px 12px;border-radius:999px;background:var(--rose);color:white;font-weight:700;font-size:13px}
+    .price{margin-top:12px}
+    .price .big{font-size:26px;font-weight:800;color:var(--rose-dark)}
+    .meta{color:var(--muted);font-size:14px;margin-top:6px}
+
+    .features{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .chip{background:linear-gradient(180deg,#fff,rgba(0,0,0,0.01));padding:10px 12px;border-radius:12px;border:1px solid rgba(184,109,92,0.08);font-weight:600;color:var(--rose-dark)}
+
+    /* Right column - cartão de conversão */
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 12px 30px rgba(20,15,12,0.06)}
+    .card h3{margin:0 0 8px}
+    .price-block{background:linear-gradient(90deg,var(--rose),var(--rose-dark));color:white;padding:14px;border-radius:10px;text-align:center}
+    .price-block .amount{font-size:20px;font-weight:800}
+    .muted{color:var(--muted);font-size:13px}
+
+    .sim{margin-top:12px}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type=number],input[type=text],select{width:100%;padding:12px;border-radius:10px;border:1px solid #f0d1c9;font-size:15px}
+    .actions{display:flex;gap:10px;margin-top:12px}
+    .btn-primary{flex:1;background:linear-gradient(90deg,var(--rose-dark),#a95143);color:white;padding:12px;border-radius:10px;text-align:center;text-decoration:none;font-weight:800}
+    .btn-ghost{flex:1;border:1px solid #eee;padding:12px;border-radius:10px;text-align:center}
+
+    .info-list{margin-top:12px}
+    .info-list li{margin-bottom:6px}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:980px){.layout{grid-template-columns:1fr;padding:0}.hero-top{grid-template-columns:1fr}} 
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">RG</div>
+        <div class="title">
+          <h1>Seu novo lar — 2 dormitórios</h1>
+          <p>Varanda • Vaga opcional • Lazer com piscina</p>
+        </div>
+      </div>
+      <div class="contact">
+        <div style="text-align:right">
+          <div class="muted">Financiamento aprovado</div>
+          <div style="font-weight:800">R$ 215.000,00</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main>
+        <section class="hero">
+          <div class="hero-top">
+            <div class="hero-media">
+              <!-- Vídeo do decorado: substitua por decorado.mp4 -->
+              <video controls playsinline poster="poster-decorado.jpg">
+                <source src="decorado.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo.
+              </video>
+
+              <!-- Bloco com texto de destaque -->
+              <div style="padding:16px">
+                <span class="badge">USE SEU 13º COMO ENTRADA</span>
+                <h2 style="margin:12px 0 6px">E aí… já sabe onde vai usar seu 13º?</h2>
+                <p class="muted">Entrada simbólica a partir de R$800 — condições facilitadas. Agende visita ao decorado e garanta condições especiais.</p>
+
+                <div class="features">
+                  <div class="chip">2 dormitórios</div>
+                  <div class="chip">Varanda</div>
+                  <div class="chip">Vaga opcional</div>
+                  <div class="chip">Piscina</div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-side">
+              <div class="price">
+                <div class="big">R$ 215.000,00</div>
+                <div class="meta">Entrada: R$ 800 • 33x R$ 899 • 2 anuais R$ 1.000</div>
+              </div>
+
+              <div style="margin-top:14px">
+                <h4 style="margin:0 0 8px">Localização</h4>
+                <!-- Vídeo da localização: substitua por localizacao.mp4 -->
+                <video controls playsinline poster="poster-localizacao.jpg">
+                  <source src="localizacao.mp4" type="video/mp4">
+                </video>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Galeria / reconhecimento social -->
+          <div style="display:flex;gap:12px;padding:18px;align-items:center;justify-content:space-between">
+            <div style="display:flex;gap:12px;align-items:center">
+              <img src="reconhecimento-facebook.jpg" alt="Reconhecimento" style="width:84px;height:56px;border-radius:8px;object-fit:cover">
+              <div>
+                <div style="font-weight:700">Lançamento com alta demanda</div>
+                <div class="muted">Vagas limitadas — condições especiais por tempo curto</div>
+              </div>
+            </div>
+
+            <div style="text-align:right">
+              <a class="btn-primary" href="#contato">Agende uma visita</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Seção de detalhes robusta -->
+        <section style="margin-top:18px">
+          <div class="card">
+            <h3>Detalhes do imóvel</h3>
+            <p class="muted">Plantas inteligentes, acabamentos modernos e opções de personalização em unidades selecionadas.</p>
+
+            <ul class="info-list">
+              <li><strong>Área:</strong> 42 - 44 m² (2 dormitórios)</li>
+              <li><strong>Varanda:</strong> integrada à sala</li>
+              <li><strong>Vaga:</strong> opção de vaga privada</li>
+              <li><strong>Lazer:</strong> piscina, salão de festas, academia</li>
+            </ul>
+
+            <p style="margin-top:8px;font-weight:700">Condições destacadas:</p>
+            <ul>
+              <li>Entrada de R$ 800,00</li>
+              <li>33x R$ 899,00</li>
+              <li>2 anuais de R$ 1.000,00</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3 id="contato">Simule e fale com um consultor</h3>
+          <div class="price-block">
+            <div class="amount">R$ 215.000,00</div>
+            <div class="muted">Financiamento aprovado — sujeito à análise</div>
+          </div>
+
+          <div class="sim">
+            <label for="entrada">Entrada (R$)</label>
+            <input id="entrada" type="number" value="800">
+
+            <label for="parcela" style="margin-top:8px">Parcela mensal (R$)</label>
+            <input id="parcela" type="number" value="899">
+
+            <label for="qtd" style="margin-top:8px">Número de parcelas</label>
+            <input id="qtd" type="number" value="33">
+
+            <label for="anuais" style="margin-top:8px">Valor anual (por vez)</label>
+            <input id="anuais" type="number" value="1000">
+
+            <div class="result" style="margin-top:12px;padding:12px;background:#fff;border-radius:10px;border:1px solid #f2d9d3">
+              <div style="font-weight:700">Resumo rápido</div>
+              <div style="margin-top:8px">Total estimado: <span id="total">R$ 0,00</span></div>
+              <div>Mensal médio (diluído 12 meses): <span id="med">R$ 0,00</span></div>
+            </div>
+
+            <div class="actions">
+              <a id="whats" class="btn-primary" href="#" target="_blank">Quero no WhatsApp</a>
+              <a class="btn-ghost" href="#" onclick="alert('Baixar planta ou enviar PDF')">Baixar planta</a>
+            </div>
+
+            <p class="muted" style="margin-top:10px">Ao clicar em WhatsApp você será direcionado para atendimento personalizado.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;text-align:center">
+          <p style="margin:6px 0 10px;font-weight:700">Quer condições exclusivas?</p>
+          <a class="btn-primary" href="#" onclick="document.getElementById('entrada').focus()">Fale com um consultor</a>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2025 Pane Plano • Imóveis — Imagens meramente ilustrativas. Consulte disponibilidade e taxas.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Funções do simulador
+    function formatBR(v){
+      return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    }
+    function atualizar(){
+      const entrada = Number(document.getElementById('entrada').value)||0;
+      const parcela = Number(document.getElementById('parcela').value)||0;
+      const qtd = Number(document.getElementById('qtd').value)||1;
+      const anual = Number(document.getElementById('anuais').value)||0;
+
+      const totalParcelas = parcela * qtd;
+      const totalAnuais = anual * 2;
+      const total = entrada + totalParcelas + totalAnuais;
+      const diluido12 = total / 12;
+
+      document.getElementById('total').textContent = formatBR(total);
+      document.getElementById('med').textContent = formatBR(diluido12);
+
+      // Atualiza link do Whatsapp com mensagem pronta
+      const base = new URL('https://api.whatsapp.com/send');
+      // Coloque aqui o número se quiser fixar: base.searchParams.set('phone','55<DDD><NUM>');
+      const msg = `Olá! Tenho interesse no imóvel de R$ 215.000. Entrada: R$ ${entrada}. Parcela: R$ ${parcela} x ${qtd}. Pode me informar mais?`;
+      base.searchParams.set('text', msg);
+      document.getElementById('whats').href = base.toString();
+    }
+    document.querySelectorAll('#entrada,#parcela,#qtd,#anuais').forEach(i=>i.addEventListener('input',atualizar));
+    atualizar();
+  </script>
+</body>
+</html>
